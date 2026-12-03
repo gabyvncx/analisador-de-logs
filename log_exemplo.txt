@@ -1,0 +1,12 @@
+2026-12-03 14:00:05 LOGIN SUCESSO usuario=ana ip=198.51.100.7
+2026-12-03 14:00:40 LOGIN FALHA usuario=bruno ip=198.51.100.8
+2026-12-03 14:00:48 LOGIN SUCESSO usuario=bruno ip=198.51.100.8
+2026-12-03 14:02:00 LOGIN FALHA usuario=admin ip=203.0.113.5
+2026-12-03 14:02:04 LOGIN FALHA usuario=root ip=203.0.113.5
+2026-12-03 14:02:08 LOGIN FALHA usuario=teste ip=203.0.113.5
+2026-12-03 14:02:12 LOGIN FALHA usuario=admin ip=203.0.113.5
+2026-12-03 14:02:16 LOGIN FALHA usuario=guest ip=203.0.113.5
+2026-12-03 14:02:20 LOGIN FALHA usuario=ana ip=203.0.113.5
+2026-12-03 14:02:30 LOGIN SUCESSO usuario=ana ip=203.0.113.5
+2026-12-03 14:05:00 LOGIN SUCESSO usuario=carla ip=198.51.100.9
+linha quebrada que o analisador deve ignorar
